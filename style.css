@@ -1,0 +1,294 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    margin-left: 0px; 
+    padding: 30px;
+    font-size: 25px;
+    gap: 30px;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+nav{
+    margin-left: 700px;
+}
+
+nav > a{
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 21px;
+    color: rgb(155, 103, 6);
+   
+}
+
+
+
+.inicial{
+    display: flex;
+    background-image: url('http://gorillaz.com/wp-content/themes/gorillaz/assets/IMG/the-mountain-desktop.webp?v=1');
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: "Special Gothic Expanded One", sans-serif;
+    height: 770px;
+}
+
+.produtos{
+     background-color: #ccc1a4; 
+     padding-bottom: 50px;
+}
+
+.simbolo{
+    display: block;
+    margin: auto;
+    padding: 40px;
+    margin-bottom: 30px;
+    height: 130px;
+}
+
+.disc-1{
+    display: block;
+    margin: auto;
+    padding: 40px;
+    margin-bottom: 30px;
+    height: 130px;
+    width: 250px;
+}
+
+.list-disc{
+    height: 770px;
+    background-color: #ccc1a4; 
+     padding-bottom: 30px;
+}
+
+.produtos > h2{
+    text-align: center;
+}
+
+.produtos > h3{
+    text-align: center;
+}
+
+
+
+#caixa{
+    height: 600px;
+    width: 89em;
+    background-color:  #ccc1a4  ;
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+}
+
+#caixa::-webkit-scrollbar{
+    display: none;
+}
+
+#caixa::scroll-button(right){
+    content:'>';
+    background-color: orange;
+    padding: 15px;
+    margin-top: 30px;
+    border-radius: 35px;
+    color: white;
+    margin-left: 30em;
+}
+
+#caixa::scroll-button(left){
+    content:'<';
+    background-color: orange;
+    border: 1 solid orange;
+    padding: 15px;
+    border-radius: 35px;
+    margin-left: 33em;
+}
+
+#caixa > img{
+    height: 400px ;
+    width: 470px;
+    margin-left: 5em;
+    margin-right: 5em;
+    margin-top: 7%;
+    align-items: center;
+    scroll-behavior: smooth;
+    scroll-snap-align: start;
+    
+}
+
+#shows{
+    height: 850px;
+    width: 89em;
+    background-color:  #D35400 ;
+}
+
+.lado-lado{
+    display: flex;         
+  align-items: flex-start; 
+  gap: 30px; 
+}
+
+.img-shows{
+    height: 600px;
+    width: 425px;
+    padding: 30px;
+    margin: 0;
+}
+
+
+
+
+.item-lista{
+    margin-top: -600px;
+    padding: 20px;
+    margin-left: 470px;
+}
+
+.item-lista > li{
+    display: flex;
+    padding: 30px;
+
+}
+
+.data{
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+    margin-left: -30px;
+    font-size: 21px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.lugar{
+    display: flex;
+    margin-right: 25px;
+    font-size: 21px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    align-items: center;
+}
+
+.palco{
+    display: flex;
+    margin-left: 100px;
+    font-size: 21px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    align-items: center;
+}
+
+.palco > button{
+    margin-left: 40px;
+    height: 50px;
+    width: 170px;
+    background-color: #D35400;
+    border: 2px solid black;
+    font-size: 22px;
+
+}
+
+.palco > button:hover{
+    background-color: black;
+    color: white;
+    transition: 0.5s;
+}
+
+.linha{
+    height: 0.5px;
+    width: 54em;
+    background-color: black;
+}
+
+#Kong-Studios{
+    height: 100vh;
+    width: 89em;
+    background-image: url("http://gorillaz.com/wp-content/themes/gorillaz/assets/IMG/kong-background.webp");
+    margin-top: 2px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-color: black;
+}
+
+#next-kong-studios{
+    background-color: black;
+    height: 750px;
+    font-family: "Bowlby One", sans-serif;
+    width: auto;
+}
+
+#next-kong-studios > p{
+    color: white;
+    font-size: 2.7em;
+    text-align: center;
+}
+
+#next-kong-studios > .button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+.button > button{
+    height: 48px;
+    width: 90px;
+    background-color: #D35400;
+    border: none;
+    color: black;
+    border-radius: 20px;
+    font-size: 23px;
+    font-family: "Bebas Neue", sans-serif;
+
+
+}
+
+
+#next-kong-studios > h3{
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+ .input-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 150px;
+    background-color: transparent;
+    color: white;
+}
+
+.input-box input{
+    width: 400px;
+    background-color: transparent;
+    padding: 10px 10px 10px 15px;
+    border: 1 solid rgb(175, 162, 162);
+    border-radius: 20px;
+    color: white;
+}
+
+#next-kong-studios > .button-2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+.button-2 > button{
+     height: 48px;
+    width: 130px;
+    background-color: white;
+    border: none;
+    color: black;
+    border-radius: 30px;
+    font-size: 18px;
+}
+
+
+
